@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.trumpetrank/trumpetrank",
+  "title": "TrumpetRank",
+  "description": "Search 550+ trumpet exercises (Arban, Clarke, Charlier, Scales) and look up valve fingerings.",
+  "version": "1.0.0",
+  "websiteUrl": "https://trumpetrank.com/mcp/",
+  "repository": {
+    "url": "https://github.com/GabrielRw/trumpetrank-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://trumpetrank.com/mcp"
+    }
+  ]
+}

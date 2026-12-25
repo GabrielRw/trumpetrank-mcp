@@ -1,0 +1,13 @@
+{
+  "name": "trumpetrank",
+  "version": "1.0.0",
+  "description": "Search 550+ trumpet exercises (Arban, Clarke, Charlier, Schlossberg, Souplesse, Scales) and look up trumpet valve fingerings.",
+  "author": {
+    "name": "TrumpetRank",
+    "url": "https://trumpetrank.com"
+  },
+  "homepage": "https://trumpetrank.com/mcp/",
+  "repository": "https://github.com/GabrielRw/trumpetrank-mcp",
+  "license": "MIT",
+  "mcpServers": "./.mcp.json"
+}
