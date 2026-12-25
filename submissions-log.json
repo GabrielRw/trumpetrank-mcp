@@ -1,0 +1,52 @@
+[
+  {
+    "name": "Official MCP Registry",
+    "url": "https://registry.modelcontextprotocol.io",
+    "submissionUrl": "https://registry.modelcontextprotocol.io/v0/servers?search=trumpetrank",
+    "wave": 2,
+    "status": "live",
+    "liveOrPrUrl": "https://registry.modelcontextprotocol.io/v0/servers?search=trumpetrank",
+    "submittedAt": "2026-12-25T09:07:08Z",
+    "notes": "Published com.trumpetrank/trumpetrank@1.0.0 with HTTP domain verification at https://trumpetrank.com/.well-known/mcp-registry-auth. Syncs automatically to GitHub MCP Registry and downstream aggregators."
+  },
+  {
+    "name": "mcpservers.org",
+    "url": "https://mcpservers.org",
+    "submissionUrl": "https://mcpservers.org/submit",
+    "wave": 2,
+    "status": "submitted",
+    "liveOrPrUrl": "https://mcpservers.org/fr/submit",
+    "submittedAt": "2026-12-25T09:08:30Z",
+    "notes": "Submitted free tier ($0) with remote Streamable HTTP URL https://trumpetrank.com/mcp and repo https://github.com/GabrielRw/trumpetrank-mcp. Under review (up to 2 weeks)."
+  },
+  {
+    "name": "Glama",
+    "url": "https://glama.ai/mcp/servers",
+    "submissionUrl": "https://glama.ai/mcp/servers",
+    "wave": 2,
+    "status": "needs_login",
+    "liveOrPrUrl": "",
+    "submittedAt": "2026-12-25T09:08:00Z",
+    "notes": "Add Server button requires signing in and completing a CAPTCHA. glama.json is already in the GitHub repo and Official MCP Registry sync also feeds Glama."
+  },
+  {
+    "name": "MCP Market",
+    "url": "https://mcpmarket.com",
+    "submissionUrl": "https://mcpmarket.com/submit",
+    "wave": 2,
+    "status": "skipped_paid_only",
+    "liveOrPrUrl": "",
+    "submittedAt": "2026-12-25T09:08:40Z",
+    "notes": "Paid only ($29 one time for GitHub repo or $69 one time for Remote MCP). Skipped per free tier rule."
+  },
+  {
+    "name": "Smithery",
+    "url": "https://www.smithery.ai",
+    "submissionUrl": "https://www.smithery.ai/servers",
+    "wave": 2,
+    "status": "unavailable",
+    "liveOrPrUrl": "",
+    "submittedAt": "2026-12-25T09:08:55Z",
+    "notes": "No self service submission flow available; /submit, /new, and /publish return 404 after Smithery shut down accounts and CLI on October 31, 2026."
+  }
+]

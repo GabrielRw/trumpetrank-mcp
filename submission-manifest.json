@@ -1,0 +1,43 @@
+{
+  "product": {
+    "name": "TrumpetRank",
+    "slug": "trumpetrank",
+    "domain": "trumpetrank.com",
+    "url": "https://trumpetrank.com",
+    "pricing_url": "https://trumpetrank.com/",
+    "contact_email": "contact@trumpetrank.com",
+    "contact_page": "https://trumpetrank.com/contact/",
+    "privacy_url": "https://trumpetrank.com/privacy/",
+    "terms_url": "https://trumpetrank.com/terms/"
+  },
+  "copy": {
+    "tagline_40c": "Trumpet sheet music and fingering MCP",
+    "tagline_60c": "Search 550+ trumpet exercises and valve fingerings via MCP",
+    "mcp_description_100c": "Search 550+ trumpet exercises (Arban, Clarke, Charlier, Scales) and look up valve fingerings.",
+    "awesome_list_bullet": "- [TrumpetRank](https://github.com/GabrielRw/trumpetrank-mcp) - Remote MCP server to search 550+ trumpet exercises (Arban, Clarke, Charlier, Schlossberg, scales) and look up Bb trumpet valve fingerings.",
+    "description_160c": "Public remote MCP server for trumpet players, teachers, and AI assistants. Search 550+ exercises across Arban, Clarke, Charlier, and scales with valve fingerings.",
+    "description_500c": "TrumpetRank provides a free, stateless Streamable HTTP MCP server at https://trumpetrank.com/mcp with no API key required. AI assistants can browse the full trumpet library, search more than 550 exercises across Arban, Clarke Technical Studies, Charlier 36 Etudes, Schlossberg, lip slurs, and scales, and look up Bb trumpet valve fingerings with concert pitch equivalents and direct sheet music links.",
+    "key_features": [
+      "Browse the structured TrumpetRank catalog of 550+ trumpet exercises",
+      "Search exercises by title, method book, category, key, or technique",
+      "Look up written Bb trumpet notes, concert pitch equivalents, and valve fingerings for any scale or note",
+      "Stateless Streamable HTTP endpoint at https://trumpetrank.com/mcp with no authentication required"
+    ]
+  },
+  "taxonomy": {
+    "primary_category": "Education / Music / MCP Server",
+    "tags": ["mcp", "mcp-server", "trumpet", "sheet-music", "music-education", "scales", "arban"],
+    "pricing_model": "Freemium",
+    "free_tier_details": "MCP server is 100% free with no API key required. Web app includes free sheet music library and 3 scored recordings per week."
+  },
+  "assets": {
+    "favicon_64": "https://trumpetrank.com/favicon.ico",
+    "logo_square_512": "https://trumpetrank.com/assets/icon-512.png",
+    "og_image_1200x630": "https://trumpetrank.com/assets/og-image.png"
+  },
+  "agent_and_mcp": {
+    "mcp_endpoint": "https://trumpetrank.com/mcp",
+    "github_repo": "https://github.com/GabrielRw/trumpetrank-mcp",
+    "docs_url": "https://trumpetrank.com/mcp/"
+  }
+}
