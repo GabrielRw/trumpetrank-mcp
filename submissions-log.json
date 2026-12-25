@@ -48,5 +48,45 @@
     "liveOrPrUrl": "",
     "submittedAt": "2026-12-25T09:08:55Z",
     "notes": "No self service submission flow available; /submit, /new, and /publish return 404 after Smithery shut down accounts and CLI on October 31, 2026."
+  },
+  {
+    "name": "SaaSHub",
+    "url": "https://www.saashub.com",
+    "submissionUrl": "https://www.saashub.com/submit",
+    "wave": 1,
+    "status": "submitted",
+    "liveOrPrUrl": "https://www.saashub.com/trumpetrank/added",
+    "submittedAt": "2026-12-25T09:13:50Z",
+    "notes": "Submitted free tier (1 to 12 week review queue, dofollow link). Categories: Online Education, Music, Education, Music Tools. Competitors: SoundSlice, SmartMusic, Tomplay."
+  },
+  {
+    "name": "Awesome Tools",
+    "url": "https://awesome.tools",
+    "submissionUrl": "https://awesome.tools/submit",
+    "wave": 1,
+    "status": "ineligible_free_tier",
+    "liveOrPrUrl": "https://awesome.tools/apps/trumpetrank",
+    "submittedAt": "2026-12-25T09:11:30Z",
+    "notes": "Draft created via agent API, but trumpetrank.com does not yet meet the free listing anti spam bar (DR 20 and 30 referring domains). Paid plans skipped."
+  },
+  {
+    "name": "AlternativeTo",
+    "url": "https://alternativeto.net",
+    "submissionUrl": "https://alternativeto.net/manage-item/",
+    "wave": 1,
+    "status": "needs_login",
+    "liveOrPrUrl": "",
+    "submittedAt": "2026-12-25T09:12:40Z",
+    "notes": "Requires signing in with Google, GitHub, Apple, or email before submitting an item."
+  },
+  {
+    "name": "punkpeye/awesome-remote-mcp-servers",
+    "url": "https://github.com/punkpeye/awesome-remote-mcp-servers",
+    "submissionUrl": "https://github.com/punkpeye/awesome-remote-mcp-servers",
+    "wave": 2,
+    "status": "blocked_prereq",
+    "liveOrPrUrl": "",
+    "submittedAt": "2026-12-25T09:11:45Z",
+    "notes": "Requires active Glama connector listing at https://glama.ai/mcp/connectors/com.trumpetrank/trumpetrank (currently 404) plus a backlink to it on trumpetrank.com."
   }
 ]
