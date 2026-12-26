@@ -108,5 +108,25 @@
     "liveOrPrUrl": "https://www.uneed.best/edit/waiting-line/101148?new=true",
     "submittedAt": "2026-12-26T09:47:00Z",
     "notes": "Submitted free tier via Chrome and joined the free waiting line for November 19, 2027. Paid options skipped."
+  },
+  {
+    "name": "notthetup/awesome-webaudio",
+    "url": "https://github.com/notthetup/awesome-webaudio",
+    "submissionUrl": "https://github.com/notthetup/awesome-webaudio/pull/277",
+    "wave": 2,
+    "status": "pr_open",
+    "liveOrPrUrl": "https://github.com/notthetup/awesome-webaudio/pull/277",
+    "submittedAt": "2026-12-26T11:54:10Z",
+    "notes": "Opened PR #277 adding TrumpetRank under Apps in readme.md (1,425 stars)."
+  },
+  {
+    "name": "noteflakes/awesome-music",
+    "url": "https://github.com/noteflakes/awesome-music",
+    "submissionUrl": "https://github.com/noteflakes/awesome-music/pull/213",
+    "wave": 2,
+    "status": "pr_open",
+    "liveOrPrUrl": "https://github.com/noteflakes/awesome-music/pull/213",
+    "submittedAt": "2026-12-26T11:54:18Z",
+    "notes": "Opened PR #213 adding TrumpetRank alphabetically under Free Music Scores in README.md (2,583 stars)."
   }
 ]
