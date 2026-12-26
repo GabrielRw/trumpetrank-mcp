@@ -88,5 +88,25 @@
     "liveOrPrUrl": "https://github.com/punkpeye/awesome-remote-mcp-servers/pull/10297",
     "submittedAt": "2026-12-26T09:19:30Z",
     "notes": "Opened PR #10297 under Education with Glama connector badge and verified backlink on https://trumpetrank.com/mcp/."
+  },
+  {
+    "name": "Alternative.me",
+    "url": "https://alternative.me",
+    "submissionUrl": "https://alternative.me/account/submissions",
+    "wave": 1,
+    "status": "submitted",
+    "liveOrPrUrl": "https://alternative.me/account/submissions",
+    "submittedAt": "2026-12-26T09:46:03Z",
+    "notes": "Submitted free tier via Chrome under Web > Media, Online / SaaS, Freemium, Browser platform, with 256x256 PNG icon. Status confirmed: Pending Approval."
+  },
+  {
+    "name": "Uneed",
+    "url": "https://www.uneed.best",
+    "submissionUrl": "https://www.uneed.best/submit-a-tool",
+    "wave": 3,
+    "status": "scheduled",
+    "liveOrPrUrl": "https://www.uneed.best/edit/waiting-line/101148?new=true",
+    "submittedAt": "2026-12-26T09:47:00Z",
+    "notes": "Submitted free tier via Chrome and joined the free waiting line for November 19, 2027. Paid options skipped."
   }
 ]
