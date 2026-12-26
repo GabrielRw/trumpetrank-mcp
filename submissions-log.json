@@ -21,13 +21,13 @@
   },
   {
     "name": "Glama",
-    "url": "https://glama.ai/mcp/servers",
-    "submissionUrl": "https://glama.ai/mcp/servers",
+    "url": "https://glama.ai/mcp/connectors/com.trumpetrank/trumpetrank",
+    "submissionUrl": "https://glama.ai/mcp/servers/GabrielRw/trumpetrank-mcp",
     "wave": 2,
-    "status": "needs_login",
-    "liveOrPrUrl": "",
-    "submittedAt": "2026-12-25T09:08:00Z",
-    "notes": "Add Server button requires signing in and completing a CAPTCHA. glama.json is already in the GitHub repo and Official MCP Registry sync also feeds Glama."
+    "status": "live",
+    "liveOrPrUrl": "https://glama.ai/mcp/connectors/com.trumpetrank/trumpetrank",
+    "submittedAt": "2026-12-26T09:17:00Z",
+    "notes": "Auto indexed from Official MCP Registry and GitHub repo. Connector status: Healthy (100% uptime, TDQS Grade A 3.8/5.0, all 3 tools detected). Both connector and server pages are live."
   },
   {
     "name": "MCP Market",
@@ -82,11 +82,11 @@
   {
     "name": "punkpeye/awesome-remote-mcp-servers",
     "url": "https://github.com/punkpeye/awesome-remote-mcp-servers",
-    "submissionUrl": "https://github.com/punkpeye/awesome-remote-mcp-servers",
+    "submissionUrl": "https://github.com/punkpeye/awesome-remote-mcp-servers/pull/10297",
     "wave": 2,
-    "status": "blocked_prereq",
-    "liveOrPrUrl": "",
-    "submittedAt": "2026-12-25T09:11:45Z",
-    "notes": "Requires active Glama connector listing at https://glama.ai/mcp/connectors/com.trumpetrank/trumpetrank (currently 404) plus a backlink to it on trumpetrank.com."
+    "status": "pr_open",
+    "liveOrPrUrl": "https://github.com/punkpeye/awesome-remote-mcp-servers/pull/10297",
+    "submittedAt": "2026-12-26T09:19:30Z",
+    "notes": "Opened PR #10297 under Education with Glama connector badge and verified backlink on https://trumpetrank.com/mcp/."
   }
 ]
