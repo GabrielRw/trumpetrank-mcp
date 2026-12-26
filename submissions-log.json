@@ -74,10 +74,10 @@
     "url": "https://alternativeto.net",
     "submissionUrl": "https://alternativeto.net/manage-item/",
     "wave": 1,
-    "status": "needs_login",
-    "liveOrPrUrl": "",
-    "submittedAt": "2026-12-25T09:12:40Z",
-    "notes": "Requires signing in with Google, GitHub, Apple, or email before submitting an item."
+    "status": "submitted",
+    "liveOrPrUrl": "https://alternativeto.net/software/trumpetrank/about/",
+    "submittedAt": "2026-12-26T09:31:00Z",
+    "notes": "Submitted free tier via Chrome with icon, screenshot, English/French/German languages, Freemium Subscription pricing, Online platform, Audio & Music + Education & Reference categories, and Soundslice + Yousician linked as alternatives. Waiting for moderator review."
   },
   {
     "name": "punkpeye/awesome-remote-mcp-servers",
